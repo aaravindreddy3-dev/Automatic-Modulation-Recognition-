@@ -24,6 +24,13 @@ A TensorFlow/Keras deep learning pipeline that classifies **7 digital RF modulat
 
 ---
 
+## Dataset & Pretrained Model
+
+Due to GitHub's file size limits, the HDF5 dataset splits (`subset_train.h5`, `subset_val.h5`, `subset_test.h5`) and trained model weights (`amr_cnn_model.h5`) are hosted on Google Drive:
+* **[Download Datasets & Trained Model (Google Drive)](https://drive.google.com/drive/folders/1A9s5u-hZAyvDtm5vXY2X2h1yBEHyAUlS?usp=drive_link)**
+
+---
+
 ## Quick Start
 
 ```bash
